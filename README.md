@@ -43,10 +43,10 @@ Yerel model kullanıldığı için API anahtarı gerekmez.
 ## Ekran Görüntüleri
 
 ### Sohbet
-![Sohbet](images/sohbet.png)
+![Sohbet](sohbet.png)            
 
 ### Bağlantı hatası
-![Bağlantı hatası](images/hata.png)
+![Bağlantı hatası](hata.png)
 
 ## Bilinen Sınırlamalar
 
